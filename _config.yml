@@ -1,0 +1,17 @@
+title: Yandu
+description: Yandu Documentation
+theme: minima
+baseurl: ""
+url: "https://yandu-app.github.io"
+
+header_pages:
+  - architecture.md
+  - guidelines.md
+  - features.md
+
+plugins:
+  - jekyll-feed
+
+kramdown:
+  input: GFM
+  syntax_highlighter: rouge
